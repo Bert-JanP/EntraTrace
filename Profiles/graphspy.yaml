@@ -2,14 +2,14 @@ version: "1.0"
 tool:
   name: "GraphSpy"
   repository_url: "https://github.com/RedByte1337/GraphSpy"
-last_checked_utc: "2026-11-28T12:11:33Z"
-last_update_utc: "2026-11-28T12:11:33Z"
+last_checked_utc: "2026-11-29T12:11:57Z"
+last_update_utc: "2026-11-29T12:11:57Z"
 user_agents:
   - "Dsreg/10.0 (Windows 10.0.19044.1826)"
   - "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"
 summary:
   total_unique_endpoints: 38
-  total_endpoint_mentions: 51
+  total_endpoint_mentions: 52
   files_scanned: 36
   api_families:
     -
