@@ -2,13 +2,13 @@ version: "1.0"
 tool:
   name: "AzureHound"
   repository_url: "https://github.com/SpecterOps/AzureHound"
-last_checked_utc: "2026-12-08T12:12:33Z"
-last_update_utc: "2026-12-08T12:12:33Z"
+last_checked_utc: "2026-12-11T12:14:39Z"
+last_update_utc: "2026-12-11T12:14:39Z"
 user_agents: []
 summary:
   total_unique_endpoints: 28
   total_endpoint_mentions: 39
-  files_scanned: 561
+  files_scanned: 562
   api_families:
     -
       family: "azure_resource_manager"
