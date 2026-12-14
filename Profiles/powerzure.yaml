@@ -2,8 +2,8 @@ version: "1.0"
 tool:
   name: "PowerZure"
   repository_url: "https://github.com/hausec/PowerZure"
-last_checked_utc: "2026-12-13T12:13:44Z"
-last_update_utc: "2026-12-13T12:13:44Z"
+last_checked_utc: "2026-12-14T12:15:32Z"
+last_update_utc: "2026-12-14T12:15:32Z"
 user_agents: []
 summary:
   total_unique_endpoints: 29
