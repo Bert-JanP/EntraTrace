@@ -2,8 +2,8 @@ version: "1.0"
 tool:
   name: "MFASweep"
   repository_url: "https://github.com/dafthack/MFASweep"
-last_checked_utc: "2026-12-16T12:10:52Z"
-last_update_utc: "2026-12-16T12:10:52Z"
+last_checked_utc: "2026-12-17T12:09:43Z"
+last_update_utc: "2026-12-17T12:09:43Z"
 user_agents:
   - "$UserAgent"
   - "Apple-iPhone9C1/1602.92"
