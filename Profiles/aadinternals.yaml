@@ -2,8 +2,8 @@ version: "1.0"
 tool:
   name: "aadinternals"
   repository_url: "https://github.com/gerenios/aadinternals"
-last_checked_utc: "2026-12-17T12:09:39Z"
-last_update_utc: "2026-12-17T12:09:39Z"
+last_checked_utc: "2026-12-18T12:11:03Z"
+last_update_utc: "2026-12-18T12:11:03Z"
 user_agents:
   - "AADInternals"
   - "Android/8.0"
