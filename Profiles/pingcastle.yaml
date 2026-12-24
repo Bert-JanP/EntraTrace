@@ -2,8 +2,8 @@ version: "1.0"
 tool:
   name: "pingcastle"
   repository_url: "https://github.com/netwrix/pingcastle"
-last_checked_utc: "2026-12-23T12:11:21Z"
-last_update_utc: "2026-12-23T12:11:21Z"
+last_checked_utc: "2026-12-24T12:11:15Z"
+last_update_utc: "2026-12-24T12:11:15Z"
 user_agents:
   - "PingCastleAutoUpdater"
 summary:

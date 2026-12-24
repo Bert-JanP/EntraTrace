@@ -2,8 +2,8 @@ version: "1.0"
 tool:
   name: "AzureHound"
   repository_url: "https://github.com/SpecterOps/AzureHound"
-last_checked_utc: "2026-12-23T12:11:14Z"
-last_update_utc: "2026-12-23T12:11:14Z"
+last_checked_utc: "2026-12-24T12:11:08Z"
+last_update_utc: "2026-12-24T12:11:08Z"
 user_agents: []
 summary:
   total_unique_endpoints: 28
